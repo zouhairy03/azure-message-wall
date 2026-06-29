@@ -1,0 +1,13 @@
+# Dependencies (re-installed with `npm install`)
+node_modules/
+
+# Azure Functions local settings (can hold secrets — never commit)
+local.settings.json
+
+# Local saved messages / runtime data
+data/
+wall-data/
+
+# OS / editor junk
+.DS_Store
+*.log
